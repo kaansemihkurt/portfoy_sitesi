@@ -1,5 +1,5 @@
 import IletisimFormu from '@/components/IletisimFormu';
-import { GithubIkon } from '@/components/Ikonlar';
+import { GithubIkon, LinkedinIkon } from '@/components/Ikonlar';
 
 export const metadata = {
   title: 'İletişim | Kaan Semih Kurt',
@@ -18,6 +18,7 @@ export default function IletisimSayfasi() {
         <aside className="side card rv">
           <h3 data-i="c.side">Diğer yollar</h3>
           <a className="rep" href="https://github.com/kaansemihkurt" target="_blank" rel="noopener"><GithubIkon /><span data-i="more.b">GitHub profilim</span></a>
+          <a className="rep" href="https://www.linkedin.com/in/kaan-kurt-902a35439/" target="_blank" rel="noopener"><LinkedinIkon /><span data-i="c.li">LinkedIn profilim</span></a>
         </aside>
         <IletisimFormu />
       </div>

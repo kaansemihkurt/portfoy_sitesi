@@ -309,7 +309,8 @@ p{margin:0 0 1em}
 /* ---------- iletişim ---------- */
 .contact{display:grid;grid-template-columns:.8fr 1.4fr;gap:34px;align-items:start;padding-top:8px}
 .side h3{font:600 .95rem var(--sans);margin-bottom:14px}
-.side .rep{margin-top:4px}
+.side .rep{display:flex;width:fit-content;margin-top:4px}
+.side .rep + .rep{margin-top:14px}
 form.card{display:grid;grid-template-columns:1fr 1fr;gap:18px 18px;padding:30px}
 .fld{display:flex;flex-direction:column;gap:7px;position:relative}
 .fld.full{grid-column:1/-1}
