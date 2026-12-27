@@ -50,7 +50,7 @@ export default async function AnaSayfa() {
         <div className="about rv">
           <p className="pull" data-i="about.q">Mühendislik temelleri, analitik düşünme.</p>
           <div>
-            <p data-i="about.p1">Manisa Celal Bayar Üniversitesi Büyük Veri Analistliği programının son sınıfındayım. Lisede makine teknikerliği okuyarak edindiğim mühendislik temellerini ve analitik düşünme becerimi, havacılık sanayisindeki 9 aylık stajımla profesyonel iş ortamına taşıdım.</p>
+            <p data-i="about.p1">Manisa Celal Bayar Üniversitesi Büyük Veri Analistliği programının son sınıfındayım. Lisede makine teknisyenliği okuyarak edindiğim mühendislik temellerini ve analitik düşünme becerimi, havacılık sanayisindeki 9 aylık stajımla profesyonel iş ortamına taşıdım.</p>
             <p data-i="about.p2">Python ve C# ile yazılım projeleri geliştiriyorum. Donanım mimarisi bilgimle sistem performansını artıracak çözümler üretebiliyorum. Teknik problem çözmeyi ve yeni şeyler öğrenmeyi seviyorum.</p>
           </div>
         </div>
@@ -60,8 +60,8 @@ export default async function AnaSayfa() {
         <div className="sec-head rv"><span className="n">02</span><h2 data-i="journey.title">Eğitim ve deneyim</h2></div>
         <div className="tl">
           <div className="ti now rv"><i className="dot"></i><article className="card lift"><p className="d" data-i="j1.date">ŞİMDİ · EĞİTİM</p><h3 data-i="j1.h">Büyük Veri Analistliği (Ön Lisans)</h3><p className="sub" data-i="j1.s">Manisa Celal Bayar Üniversitesi · Devam ediyor, son yıl</p></article></div>
-          <div className="ti rv"><i className="dot"></i><article className="card lift"><p className="d" data-i="j2.date">2024 · EĞİTİM</p><h3 data-i="j2.h">Makine Teknikerliği</h3><p className="sub" data-i="j2.s">MOSTEM Mesleki ve Teknik Anadolu Lisesi</p></article></div>
-          <div className="ti rv"><i className="dot"></i><article className="card lift"><p className="d" data-i="j3.date">2023–2024 · DENEYİM (9 AY)</p><h3 data-i="j3.h">Makine Teknikeri (Stajyer)</h3><p className="sub" data-i="j3.s">HMS Uçak ve Havacılık Sanayi, Manisa</p>
+          <div className="ti rv"><i className="dot"></i><article className="card lift"><p className="d" data-i="j2.date">2024 · EĞİTİM</p><h3 data-i="j2.h">Makine Teknisyenliği</h3><p className="sub" data-i="j2.s">MOSTEM Mesleki ve Teknik Anadolu Lisesi</p></article></div>
+          <div className="ti rv"><i className="dot"></i><article className="card lift"><p className="d" data-i="j3.date">2023–2024 · DENEYİM (9 AY)</p><h3 data-i="j3.h">Makine Teknisyeni (Stajyer)</h3><p className="sub" data-i="j3.s">HMS Uçak ve Havacılık Sanayi, Manisa</p>
             <ul>
               <li data-i="j3.b1">Lise son sınıfta, havacılık ve uzay sanayisinin yüksek kalite standartlarındaki üretim süreçlerinde görev aldım.</li>
               <li data-i="j3.b2">Fabrika ortamında endüstriyel disiplin, iş güvenliği ve takım çalışması konularında doğrudan deneyim kazandım.</li>
