@@ -39,8 +39,9 @@ export default function ProjeGalerisi() {
       <ul className="galeri">
         {PROJELER.map((p) => (
           <li key={p.slug} hidden={kat !== 'hepsi' && p.kat !== kat} style={{ viewTransitionName: `proje-${p.slug}` }}>
-            <Link className={p.yeni ? 'kkart enyeni' : 'kkart'} href={`/projeler/${p.slug}`} onPointerMove={isik}>
+            <Link className={p.yeni ? 'kkart enyeni' : p.devam ? 'kkart devam' : 'kkart'} href={`/projeler/${p.slug}`} onPointerMove={isik}>
               {p.yeni && <span className="yeni-rozet">{t('g.new')}</span>}
+              {p.devam && <span className="yeni-rozet devam">{t('g.ongoing')}</span>}
               <span className="kimg"><img src={p.img} width="900" height="470" alt="" style={{ objectPosition: `${p.odak} 50%` }} /></span>
               <span className="kgovde">
                 <span className="klabel">{t(p.etiket)}</span>
