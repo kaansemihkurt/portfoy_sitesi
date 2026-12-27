@@ -29,7 +29,7 @@ export default function EtheriaSayfasi() {
       </div>
       <section className="card detay rv">
         <h2 data-i="et.about">{ceviri('et.about', 'tr')}</h2>
-        <ul>{['et.b1', 'et.b2', 'et.b3'].map((k) => <li key={k} data-i={k}>{ceviri(k, 'tr')}</li>)}</ul>
+        <p className="soluk" data-i="et.wip">{ceviri('et.wip', 'tr')}</p>
         <ul className="tags"><li className="tag">Godot 4</li><li className="tag">GDScript</li><li className="tag">C#</li><li className="tag" data-i="et.t1">{ceviri('et.t1', 'tr')}</li></ul>
       </section>
       <section className="card detay">
