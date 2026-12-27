@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { GithubIkon } from '@/components/Ikonlar';
+import { ProjeGeri, ProjeSonraki } from '@/components/ProjeGezinme';
 
 export const metadata = {
   title: 'Zafiyet İstihbarat Panosu: vaka çalışması | Kaan Semih Kurt',
@@ -320,9 +321,11 @@ function Icerik({ dil }) {
 export default function ZafiyetPanosuSayfasi() {
   return (
     <main id="main" className="wrap">
+      <ProjeGeri />
       <div className="dil-tr" lang="tr"><Icerik dil="tr" /></div>
       <div className="dil-en" lang="en"><Icerik dil="en" /></div>
       <div className="dil-ja" lang="ja"><Icerik dil="ja" /></div>
+      <ProjeSonraki slug="zafiyet-panosu" />
     </main>
   );
 }

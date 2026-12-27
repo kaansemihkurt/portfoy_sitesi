@@ -1,4 +1,5 @@
 import { GithubIkon } from '@/components/Ikonlar';
+import { ProjeGeri, ProjeSonraki } from '@/components/ProjeGezinme';
 
 export const metadata = {
   title: 'MITRE ATT&CK Ağ Analizi | Kaan Semih Kurt',
@@ -10,6 +11,7 @@ export const metadata = {
 export default function MitreAttackSayfasi() {
   return (
     <main id="main" className="wrap">
+      <ProjeGeri />
       <div className="page-head rv">
         <p className="eyebrow" data-i="mitre.eyebrow">SOSYAL AĞ ANALİZİ · MITRE ATT&amp;CK v20.0</p>
         <h1 data-i="p0.h">Tehdit İstihbaratında İki Parçalı Ağ Analizi (MITRE ATT&amp;CK)</h1>
@@ -29,6 +31,13 @@ export default function MitreAttackSayfasi() {
           <GithubIkon /><span data-i="p0.gh">Projeyi GitHub&apos;da gör</span>
         </a>
       </div>
+      <section className="card detay rv">
+        <h2 data-i="g.how">Nasıl yaptım?</h2>
+        <p data-i="p0.d">Sosyal Ağ Analizi dersi dönem ödevi. 174 siber tehdit grubunu kullandıkları 515 saldırı tekniğine bağlayan iki parçalı ağı kurdum; hangi grupların benzer davrandığını ve sınırlı bütçeli bir savunma ekibinin hangi teknikleri önce tespit etmesi gerektiğini ağ analiziyle yanıtladım.</p>
+        <ul><li data-i="p0.b1">Python (networkx) ile MITRE ATT&amp;CK STIX verisinden ağı kurdum; Newman ağırlıklı projeksiyon, Louvain/Leiden toplulukları ve 100 rastgele ağlık null model ile topluluk yapısının rastlantı olmadığını gösterdim.</li><li data-i="p0.b2">Açgözlü kapsama analiziyle yalnızca 6 tekniğin grupların %90&apos;ını yakaladığını buldum; sonuçları arama, detay paneli ve topluluk filtresi olan TR/EN etkileşimli bir ağda (Cytoscape.js) yayımladım.</li></ul>
+        <ul className="tags"><li className="tag">Python</li><li className="tag">networkx</li><li className="tag" data-i="p0.t3">Ağ analizi</li><li className="tag" data-i="p0.t4">Siber güvenlik</li><li className="tag">Cytoscape.js</li></ul>
+      </section>
+      <ProjeSonraki slug="mitre-attack" />
     </main>
   );
 }

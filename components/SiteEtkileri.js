@@ -78,6 +78,13 @@ export default function SiteEtkileri() {
     return () => document.removeEventListener('click', tikla);
   }, []);
 
+  // Site kendi içindeki bir çerçevede açılırsa (ör. enflasyon hikâyesindeki "← Portföy") ana pencereye çık.
+  useEffect(() => {
+    try {
+      if (window.top !== window.self && window.top.location.origin === location.origin) window.top.location.href = location.href;
+    } catch (e) {}
+  }, []);
+
   // Her sayfa değişiminde: seçili dili yeni sayfaya uygula, bölümleri belirt.
   useEffect(() => {
     dilUygula(dilSec(), false);

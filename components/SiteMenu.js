@@ -16,7 +16,7 @@ export default function SiteMenu() {
     <ul className="nav">
       {BAGLANTILAR.map((b) => (
         <li key={b.href}>
-          <Link href={b.href} aria-current={yol === b.href ? 'page' : undefined} data-i={b.anahtar}>
+          <Link href={b.href} aria-current={yol === b.href || (b.href !== '/' && yol.startsWith(`${b.href}/`)) ? 'page' : undefined} data-i={b.anahtar}>
             {b.metin}
           </Link>
         </li>
