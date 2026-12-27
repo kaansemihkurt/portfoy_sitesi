@@ -1,6 +1,5 @@
 'use client';
 
-import { YildizIkon } from './Ikonlar';
 import { useDil } from './useDil';
 import KonutGrafigi from './KonutGrafigi';
 import { ceviri } from '@/lib/sozluk';
@@ -127,7 +126,7 @@ export default function KonutDetay() {
   return (
     <>
       <div className="page-head rv">
-        <p className="yildiz-rozet duz"><YildizIkon />{t('kp.star')}</p>
+        <p className="yeni-rozet duz">{t('g.new')}</p>
         <p className="eyebrow">{t('kp.label')}</p>
         <h1>{t('kp.h')}</h1>
         <p>{t('kp.d')}</p>

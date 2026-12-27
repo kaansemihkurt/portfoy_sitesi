@@ -3,7 +3,6 @@
 import { useState } from 'react';
 import { flushSync } from 'react-dom';
 import Link from 'next/link';
-import { YildizIkon } from './Ikonlar';
 import { useCeviri } from './useCeviri';
 import { PROJELER, KATEGORILER } from '@/lib/projeler';
 
@@ -40,8 +39,8 @@ export default function ProjeGalerisi() {
       <ul className="galeri">
         {PROJELER.map((p) => (
           <li key={p.slug} hidden={kat !== 'hepsi' && p.kat !== kat} style={{ viewTransitionName: `proje-${p.slug}` }}>
-            <Link className={p.yildiz ? 'kkart yildizli' : 'kkart'} href={`/projeler/${p.slug}`} onPointerMove={isik}>
-              {p.yildiz && <span className="yildiz-rozet"><YildizIkon size={13} />{t('kp.star')}</span>}
+            <Link className={p.yeni ? 'kkart enyeni' : 'kkart'} href={`/projeler/${p.slug}`} onPointerMove={isik}>
+              {p.yeni && <span className="yeni-rozet">{t('g.new')}</span>}
               <span className="kimg"><img src={p.img} width="900" height="470" alt="" style={{ objectPosition: `${p.odak} 50%` }} /></span>
               <span className="kgovde">
                 <span className="klabel">{t(p.etiket)}</span>

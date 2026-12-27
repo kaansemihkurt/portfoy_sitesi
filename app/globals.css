@@ -193,9 +193,9 @@ p{margin:0 0 1em}
 .karac{color:var(--mut);font:500 .74rem/1.4 var(--mono);margin-top:12px}
 .kgit{margin-top:auto;padding-top:14px;font-weight:600;font-size:.88rem;color:var(--accent)}
 .kkart:hover .kgit{text-decoration:underline;text-underline-offset:4px}
-.kkart.yildizli{border-color:rgba(255,200,87,.6);box-shadow:0 0 0 1px rgba(255,200,87,.22),0 24px 50px -30px rgba(255,200,87,.45)}
-.yildiz-rozet{position:absolute;z-index:1;top:-14px;left:14px;display:inline-flex;align-items:center;gap:7px;margin:0;padding:7px 13px;border-radius:999px;background:#ffc857;color:#1d1500;font:700 .78rem/1 var(--sans);letter-spacing:.01em}
-.yildiz-rozet.duz{position:static;margin-bottom:16px;color:#1d1500;font-size:.78rem}
+.kkart.enyeni{border-color:rgba(76,195,138,.65);box-shadow:0 0 0 1px rgba(76,195,138,.22),0 24px 50px -30px rgba(76,195,138,.5)}
+.yeni-rozet{position:absolute;z-index:1;top:-14px;left:14px;display:inline-flex;align-items:center;gap:7px;margin:0;padding:7px 13px;border-radius:999px;background:#4cc38a;color:#04210f;font:700 .78rem/1 var(--sans);letter-spacing:.01em}
+.yeni-rozet.duz{position:static;margin-bottom:16px;color:#04210f;font-size:.78rem}
 @media (max-width:900px){.galeri{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){
   .galeri{grid-template-columns:1fr;gap:18px}
