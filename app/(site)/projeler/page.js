@@ -1,4 +1,4 @@
-import { GithubIkon } from '@/components/Ikonlar';
+import { GithubIkon, YildizIkon } from '@/components/Ikonlar';
 
 // ⚠ KAAN: Zafiyet panosu canlı adresini yaz (ör. 'https://xxx.azurestaticapps.net'); null iken link gösterilmez.
 const ZAFIYET_URL = null;
@@ -16,8 +16,28 @@ export default function ProjelerSayfasi() {
         <h1 data-i="proj.title">Projeler</h1>
         <p data-i="proj.lead">Ders, bitirme ve yazılım çalışmalarımdan seçmeler.</p>
       </div>
-      <div style={{ marginTop: 34 }}>
-        <article className="card feature rv">
+      <div style={{ marginTop: 44 }}>
+        <article className="card feature yildizli rv">
+          <p className="yildiz-rozet"><YildizIkon /><span data-i="kp.star">Yıldızlı proje</span></p>
+          <a className="thumb-link" href="/img/konut-tahmini-onizleme.png" target="_blank" rel="noopener">
+            <img className="thumb" src="/img/konut-tahmini-onizleme.png" width="900" height="470" alt="Aylık konut satışı grafiği: 2020–2026 gerçekleşen satışlar ve Ekim 2028'e kadar tahmin; 2027 tahmini 1,68 milyon, test R² 0,64'ten 0,78'e" data-i-attr="alt:kp.alt" />
+          </a>
+          <div className="body">
+            <p className="eyebrow" data-i="kp.label">MAKİNE ÖĞRENMESİ PROJESİ</p>
+            <h3 data-i="kp.h">Türkiye&apos;de Konut Satışlarının Makine Öğrenmesi ile Tahmini</h3>
+            <p style={{ marginTop: 14 }} data-i="kp.d">Uygulamalı Veri Analizi dersi projesi. 81 ilin 2013–2026 aylık konut satışlarını kredi faizi, enflasyon, kur ve Google aramalarıyla birleştirip önümüzdeki 24 ayı tahmin ettim. Model, 2027 için 1,68 milyon satış öngörüyor.</p>
+            <ul>
+              <li data-i="kp.b1">Sekiz modeli aynı 36 test ayında karşılaştırdım. İlk modelde 0,64 olan test R² değeri, SARIMAX, UCM ve XGBoost&apos;u birleştiren son modelde 0,78&apos;e çıktı; ortalama aylık hata %9,0.</li>
+              <li data-i="kp.b2">Farklı faiz senaryolarında tahminin nasıl değiştiğini gösteren bir Streamlit uygulaması geliştirdim. SHAP analizinde en etkili değişken konut kredisi faizi çıktı.</li>
+            </ul>
+            <ul className="tags"><li className="tag">Python</li><li className="tag">XGBoost</li><li className="tag">SARIMAX</li><li className="tag" data-i="kp.t4">Zaman serisi</li><li className="tag">Streamlit</li><li className="tag">TÜİK</li></ul>
+            <div className="links">
+              <a className="rep" href="/img/konut-tahmini-onizleme.png" target="_blank" rel="noopener" data-i="kp.big">Tahmin grafiğini büyüt ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article className="card feature rv" style={{ marginTop: 24 }}>
           <a className="thumb-link" href="/projeler/mitre-attack">
             <img className="thumb" src="/img/mitre-attack-onizleme.png" width="900" height="470" loading="lazy" alt="MITRE ATT&CK tehdit grubu–teknik ağının önizlemesi: renkli düğümler tehdit grubu toplulukları, gri düğümler teknikler" data-i-attr="alt:p0.alt" />
           </a>
