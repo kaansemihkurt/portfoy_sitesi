@@ -2,6 +2,7 @@ import Link from 'next/link';
 import SiteMenu from '@/components/SiteMenu';
 import SiteEtkileri from '@/components/SiteEtkileri';
 import YilbasiGokyuzu from '@/components/YilbasiGokyuzu';
+import YilbasiKardanAdam from '@/components/YilbasiKardanAdam';
 import { AyIkon, GunesIkon } from '@/components/Ikonlar';
 
 export default function SiteLayout({ children }) {
@@ -11,6 +12,7 @@ export default function SiteLayout({ children }) {
       <header className="top">
         <div className="wrap">
           <Link className="brand" href="/"><img className="foto" src="/img/kaan.webp" width="44" height="44" alt="" />Kaan Semih Kurt</Link>
+          <YilbasiKardanAdam />
           <nav aria-label="Ana menü" data-i-attr="aria-label:nav.main">
             <SiteMenu />
           </nav>

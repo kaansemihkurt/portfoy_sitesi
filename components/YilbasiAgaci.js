@@ -265,6 +265,7 @@ export default function YilbasiAgaci() {
     }
 
     function ciz(dt) {
+      if (w < 40 || h < 200) return; // sayfadan çıkılırken kutu bir an sıfır boyutlu olur
       ca = Math.cos(aci); sa = Math.sin(aci); ce = Math.cos(egim); se = Math.sin(egim);
       g.globalCompositeOperation = 'source-over';
       g.globalAlpha = 1;
