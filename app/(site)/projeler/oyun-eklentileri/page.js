@@ -16,7 +16,7 @@ export default function OyunEklentileriSayfasi() {
         <p data-i="p3.d">Çok oyunculu bir oyun platformu için mimarisini kurup sıfırdan kodladığım iki sistem eklentisi.</p>
       </div>
       <div className="card feature rv" style={{ marginTop: 28 }}>
-        <span className="thumb-link"><img className="thumb" src="/img/oyun-eklentileri.svg" width="900" height="470" alt="" /></span>
+        <span className="thumb-link"><img className="thumb" src="/img/oyun-eklentileri-onizleme.webp" width="900" height="470" alt="" /></span>
         <div className="body">
           <ul>
             <li><strong data-i="p3.b1l">Market sistemi:</strong> <span data-i="p3.b1">Oyuncuların oyun içi ekonomide ticaret yapmasını sağlayan dinamik altyapı.</span></li>

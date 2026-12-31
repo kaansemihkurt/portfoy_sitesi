@@ -16,7 +16,7 @@ export default function UzumSayfasi() {
         <p data-i="p2.d">İklim faktörlerinin üzüm hasat verimliliğine etkisini inceleyen büyük veri projesi.</p>
       </div>
       <div className="card feature rv" style={{ marginTop: 28 }}>
-        <span className="thumb-link"><img className="thumb" src="/img/uzum-rekoltesi.svg" width="900" height="470" alt="" /></span>
+        <span className="thumb-link"><img className="thumb" src="/img/uzum-rekoltesi-onizleme.webp" width="900" height="470" alt="" /></span>
         <div className="body">
           <h2 data-i="g.how">Nasıl yaptım?</h2>
           <ul style={{ marginTop: 14 }}><li data-i="p2.b1">Python ile veri setlerini işledim.</li><li data-i="p2.b2">Geçmiş verileri modelleyip tarımsal verim analizi yaptım.</li></ul>

@@ -4,7 +4,7 @@ import SssListesi from '@/components/SssListesi';
 import YilbasiAgaci from '@/components/YilbasiAgaci';
 import YilbasiSayaci from '@/components/YilbasiSayaci';
 import { PROJELER } from '@/lib/projeler';
-import { GithubIkon } from '@/components/Ikonlar';
+import { ceviri } from '@/lib/sozluk';
 
 export const dynamic = 'force-dynamic';
 
@@ -91,21 +91,21 @@ export default async function AnaSayfa() {
       <section className="section" id="proje">
         <div className="sec-head rv"><span className="n">04</span><h2 data-i="feat.title">Öne çıkan proje</h2></div>
         <article className="card feature rv">
-          <a className="thumb-link" href="https://kaansemihkurt.github.io/tufe-enflasyon/" target="_blank" rel="noopener">
-            <img className="thumb" src="/img/enflasyon-onizleme.png" width="900" height="470" loading="lazy" alt="Enflasyon veri hikâyesinin önizlemesi: 13 harcama grubunun fiyat artışı, eğitim %1.281, giyim %209, genel TÜFE %765" data-i-attr="alt:p1.alt" />
-          </a>
+          <Link className="thumb-link" href="/projeler/etheria">
+            <img className="thumb" src="/img/etheria-onizleme.webp" width="900" height="470" loading="lazy" alt={ceviri('et.alt', 'tr')} data-i-attr="alt:et.alt" />
+          </Link>
           <div className="body">
-            <p className="eyebrow" data-i="p1.label">ÖNE ÇIKAN PROJE</p>
-            <h3 data-i="p1.h">Enflasyon Ortalaması Neyi Saklıyor?</h3>
-            <p style={{ marginTop: 14 }} data-i="p1.d">Kullanıcı Arayüzü Tasarımı dersi için hazırladığım proje. TÜİK&apos;in TÜFE verilerini kullanarak 13 harcama grubunun 2020&apos;den 2026&apos;ya nasıl farklı hızlarda pahalandığını anlatan, kaydırmayla ilerleyen interaktif bir veri hikâyesi.</p>
+            <span className="yeni-rozet devam duz" data-i="g.ongoing">{ceviri('g.ongoing', 'tr')}</span>
+            <p className="eyebrow" data-i="et.label">{ceviri('et.label', 'tr')}</p>
+            <h3 data-i="et.h">{ceviri('et.h', 'tr')}</h3>
+            <p style={{ marginTop: 14 }} data-i="et.d">{ceviri('et.d', 'tr')}</p>
             <ul>
-              <li data-i="p1.b1">Python (pandas) ile iki TÜİK dosyasını birleştirip tüm serileri Aralık 2020 = 100 olacak şekilde yeniden tabanladım; sonuçları TÜİK&apos;in yayımladığı tabloyla doğruladım.</li>
-              <li data-i="p1.b2">D3.js ile kaydırmayla canlanan çizgi grafiği, sıralı çubuk grafik ve treemap ile kullanıcının dönem ile grup seçip kendi karşılaştırmasını yapabildiği keşif aracını kodladım.</li>
+              <li data-i="et.b1">{ceviri('et.b1', 'tr')}</li>
+              <li data-i="et.b2">{ceviri('et.b2', 'tr')}</li>
             </ul>
-            <ul className="tags"><li className="tag">Python</li><li className="tag">D3.js</li><li className="tag" data-i="p1.t3">Veri hikâyeciliği</li><li className="tag">TÜİK</li></ul>
+            <ul className="tags"><li className="tag">Godot 4</li><li className="tag">GDScript</li><li className="tag">C#</li><li className="tag" data-i="et.t1">{ceviri('et.t1', 'tr')}</li></ul>
             <div className="links">
-              <a className="rep" href="https://kaansemihkurt.github.io/tufe-enflasyon/" target="_blank" rel="noopener" data-i="p1.live">Canlı siteyi aç →</a>
-              <a className="rep" href="https://github.com/kaansemihkurt/tufe-enflasyon" target="_blank" rel="noopener"><GithubIkon /><span data-i="p1.gh">Projeyi GitHub&apos;da gör</span></a>
+              <Link className="rep" href="/projeler/etheria" data-i="g.open">{ceviri('g.open', 'tr')}</Link>
             </div>
           </div>
         </article>
