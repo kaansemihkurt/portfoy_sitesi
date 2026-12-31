@@ -76,7 +76,7 @@ export default async function GirisSayfasi({ searchParams }) {
   return (
     <main className="giris">
       <form action={girisYap} className="card giris-kart">
-        <a className="brand" href="/"><img className="foto" src="/img/kaan.webp" width="40" height="40" alt="" />Kaan Semih Kurt</a>
+        <a className="brand" href="/"><img className="foto" src="/img/kaan.webp" width="44" height="44" alt="" />Kaan Semih Kurt</a>
         <h1>Yönetici girişi</h1>
         {mesaj && <p className={`uyari ${mesaj.tur}`} role="alert">{mesaj.metin}</p>}
         <div className="fld">
