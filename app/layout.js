@@ -1,5 +1,7 @@
 import Script from 'next/script';
+import { yilbasiBetigi } from '@/lib/yilbasi';
 import './globals.css';
+import './yilbasi.css';
 
 export const metadata = {
   title: 'Kaan Semih Kurt | Büyük Veri Analistliği',
@@ -12,7 +14,7 @@ export const metadata = {
 export const viewport = { themeColor: '#060b1d' };
 
 // Sayfa çizilmeden önce kayıtlı temayı uygular (beyaz yanıp sönmeyi önler).
-const temaBetigi = `document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}`;
+const temaBetigi = `document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}${yilbasiBetigi}`;
 
 export default function RootLayout({ children }) {
   return (

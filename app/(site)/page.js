@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import { sql } from '@/lib/db';
 import SssListesi from '@/components/SssListesi';
+import YilbasiAgaci from '@/components/YilbasiAgaci';
+import YilbasiSayaci from '@/components/YilbasiSayaci';
+import { PROJELER } from '@/lib/projeler';
 import { GithubIkon } from '@/components/Ikonlar';
 
 export const dynamic = 'force-dynamic';
@@ -27,7 +30,9 @@ export default async function AnaSayfa() {
             <Link className="btn pri" href="/projeler" data-i="hero.cta1">Projelerimi gör →</Link>
             <a className="btn" href="#hakkimda" data-i="hero.cta2">Hakkımda</a>
           </div>
+          <YilbasiSayaci />
         </div>
+        <YilbasiAgaci />
         <aside className="card glance rv">
           <p className="gt" data-i="glance.title">Bir bakışta</p>
           <dl>
@@ -41,7 +46,7 @@ export default async function AnaSayfa() {
 
       <div className="stats rv">
         <div><b data-i="stat.1.n">9 ay</b><span data-i="stat.1.l">endüstriyel staj</span></div>
-        <div><b>3</b><span data-i="stat.2.l">proje</span></div>
+        <div><b>{PROJELER.length}</b><span data-i="stat.2.l">proje</span></div>
         <div><b>3</b><span data-i="stat.3.l">programlama dili</span></div>
       </div>
 

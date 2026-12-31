@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import SiteMenu from '@/components/SiteMenu';
 import SiteEtkileri from '@/components/SiteEtkileri';
+import YilbasiGokyuzu from '@/components/YilbasiGokyuzu';
 import { AyIkon, GunesIkon } from '@/components/Ikonlar';
 
 export default function SiteLayout({ children }) {
@@ -26,6 +27,8 @@ export default function SiteLayout({ children }) {
           </div>
         </div>
       </header>
+      <div className="yb yb-isiklar" aria-hidden="true"><i /><i /><i /></div>
+      <YilbasiGokyuzu />
 
       {children}
 
