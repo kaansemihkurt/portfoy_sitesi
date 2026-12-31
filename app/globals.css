@@ -51,6 +51,7 @@ a{color:inherit}
 .top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font:600 1.08rem/1 var(--serif);text-decoration:none;letter-spacing:-.01em;margin-right:auto;padding:6px 0}
 .mark{width:22px;height:22px;border-radius:50%;background:var(--accent);display:inline-grid;place-items:center;color:var(--accent-ink);font:700 .62rem/1 var(--mono);letter-spacing:0}
+.brand .foto{width:40px;height:40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--accent)}
 .nav{display:flex;gap:4px;list-style:none;margin:0;padding:0}
 .nav a{display:block;text-decoration:none;color:var(--mut);font-size:.92rem;font-weight:500;padding:8px 12px;border-radius:999px;transition:color .2s,background .2s}
 .nav a:hover{color:var(--ink);background:var(--bg2)}

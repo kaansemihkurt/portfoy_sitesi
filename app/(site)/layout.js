@@ -10,7 +10,7 @@ export default function SiteLayout({ children }) {
       <a className="skip" href="#main" data-i="skip">İçeriğe geç</a>
       <header className="top">
         <div className="wrap">
-          <Link className="brand" href="/"><span className="mark" aria-hidden="true">K</span>Kaan Semih Kurt</Link>
+          <Link className="brand" href="/"><img className="foto" src="/img/kaan.webp" width="40" height="40" alt="" />Kaan Semih Kurt</Link>
           <nav aria-label="Ana menü" data-i-attr="aria-label:nav.main">
             <SiteMenu />
           </nav>
